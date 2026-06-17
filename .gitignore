@@ -1,0 +1,5 @@
+# Ignore all files in recording folder
+recording/
+
+# Ignore all files in vidsurv folder
+vidsurv/
